@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Custom Dropdown</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <div class="container">
+        <h1>⬇ Custom Dropdown</h1>
+        <div class="sub">Fully styled · Keyboard accessible</div>
+
+        <div class="dropdown" id="customDropdown">
+
+            <!-- Trigger -->
+            <button class="dropdown-trigger" id="dropdownTrigger" aria-haspopup="listbox" aria-expanded="false" aria-label="Select an option">
+                <span class="label placeholder" id="selectedLabel">Choose an option…</span>
+                <span class="arrow" id="arrowIcon">▾</span>
+            </button>
+
+            <!-- Menu -->
+            <div class="dropdown-menu" id="dropdownMenu" role="listbox" aria-label="Options">
+
+                <div class="dropdown-option" role="option" data-value="react" data-icon="⚛️" tabindex="0">
+                    <span class="icon">⚛️</span>
+                    <span>React</span>
+                    <span class="check">✓</span>
+                </div>
+
+                <div class="dropdown-option" role="option" data-value="vue" data-icon="🟢" tabindex="0">
+                    <span class="icon">🟢</span>
+                    <span>Vue</span>
+                    <span class="check">✓</span>
+                </div>
+
+                <div class="dropdown-option" role="option" data-value="angular" data-icon="🔴" tabindex="0">
+                    <span class="icon">🔴</span>
+                    <span>Angular</span>
+                    <span class="check">✓</span>
+                </div>
+
+                <div class="dropdown-option" role="option" data-value="svelte" data-icon="🟠" tabindex="0">
+                    <span class="icon">🟠</span>
+                    <span>Svelte</span>
+                    <span class="check">✓</span>
+                </div>
+
+                <div class="dropdown-option" role="option" data-value="solid" data-icon="🔵" tabindex="0">
+                    <span class="icon">🔵</span>
+                    <span>Solid</span>
+                    <span class="check">✓</span>
+                </div>
+
+                <div class="dropdown-option" role="option" data-value="qwik" data-icon="⚡" tabindex="0">
+                    <span class="icon">⚡</span>
+                    <span>Qwik</span>
+                    <span class="check">✓</span>
+                </div>
+
+            </div>
+        </div>
+
+        <!-- Selected display -->
+        <div class="selected-display" id="selectedDisplay">
+            <span class="label">Selected</span>
+            <span class="value empty" id="displayValue">—</span>
+        </div>
+    </div>
+</body>
+</html>
